@@ -37,6 +37,8 @@ in the Data project we can add the following : OurDbContext , OurFakeContext , O
     }
 
 ///Now with standard repositories
+
+
     public class AccountingUnitOfWork<TContext> : BaseUow<TContext>
         where TContext : IDbContext
     {
@@ -46,6 +48,8 @@ in the Data project we can add the following : OurDbContext , OurFakeContext , O
     }
 
 Now in the Web project we can add controller like the following
+
+
     public class AccountController : BaseMasterController<Account 
                 , AccountingUnitOfWork<AccountingDbContext>, AccountController >
     {
