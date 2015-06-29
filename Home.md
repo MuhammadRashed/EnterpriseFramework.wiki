@@ -1,7 +1,13 @@
 Welcome to the EnterpriseFramework wiki!
 
 You can build your app with three projects : Core - Data - Web
-The Core project contains your models for example this class:
+
+you can reference them using nuget commands
+
+
+1) The Core project:
+add your nuget package using command : Install-Package EnterpriseFramework.Core
+this project contains your models for example this class:
 
 
 
@@ -14,6 +20,9 @@ The Core project contains your models for example this class:
         public bool IsParent { get; set; }
     }
 
+
+2) Data project:
+add your nuget package using command : Install-Package EnterpriseFramework.Data
 
 in the Data project we can add the following : OurDbContext , OurFakeContext , OurUnitOfWork , Our Custom Repository.
 
@@ -47,6 +56,11 @@ in the Data project we can add the following : OurDbContext , OurFakeContext , O
         public IDataRepository<Journal> Journals { get { return GetStandardRepository<Journal>(); } }
         public IDataRepository<JournalAccount> JournalAccounts { get{ return GetStandardRepository<JournalAccount>(); } }
     }
+
+
+
+3) Web project:
+add your nuget package using command : Install-Package EnterpriseFramework.Web
 
 Now in the Web project we can add controller like the following
 
