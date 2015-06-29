@@ -62,3 +62,7 @@ Now in the Web project we can add controller like the following
     }
 
  
+Now you have a full functional Insert / Update / Delete / List functions , but please note that you might need to create custom index in your view folder to customize the grid columns.
+
+Enjoy!
+والحمدلله رب العالمين
