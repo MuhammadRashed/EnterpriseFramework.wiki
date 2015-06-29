@@ -3,8 +3,9 @@ Welcome to the EnterpriseFramework wiki!
 You can build your app with three projects : Core - Data - Web
 The Core project contains your models for example this class:
 
-namespace Accounting.Core
-{
+
+
+
     public class Account: BaseModel 
     {
         public string Code { get; set; }
@@ -12,7 +13,7 @@ namespace Accounting.Core
         public string Name { get; set; }
         public bool IsParent { get; set; }
     }
-}
+
 
 in the Data project we can add the following : OurDbContext , OurFakeContext , OurUnitOfWork , Our Custom Repository.
 
