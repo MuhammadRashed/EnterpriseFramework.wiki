@@ -85,3 +85,7 @@ Now you have a full functional Insert / Update / Delete / List functions , but p
 
 Enjoy!
 والحمدلله رب العالمين
+
+
+<p><a href="https://www.facebook.com/profile.php?id=Muhammadrashedotahbashi">https://www.facebook.com/profile.php?id=Muhammadrashedotahbashi</a>
+<a href="https://eg.linkedin.com/pub/muhammad-rashed-otahbashi/50/529/947">https://eg.linkedin.com/pub/muhammad-rashed-otahbashi/50/529/947</a></p>
