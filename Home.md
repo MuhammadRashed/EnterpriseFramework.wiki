@@ -1,4 +1,8 @@
-Welcome to the EnterpriseFramework wiki!
+Welcome to the EnterpriseFramework 
+Welcome to Enterprise Framework, this framework is to help build enterprise solutions using Asp.Net MVC with Repository Pattern and Unit of Work Patter all together easily
+
+Repository Pattern
+This pattern is to encapsulate communicating with the data source with ability to use real or fake infrastructure classes, enterprise framework enables you to use entity framework easily with ability to use generic or custom repositories
 
 You can build your app with three projects : Core - Data - Web
 
